@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav aria-label="Primary navigation">
+      <div class="left">
+        <a href="#home">Selvam R</a>
+      </div>
+      <div class="right">
+        <div class="links">
+          <a href="#skills">
+            <i class="fa-solid fa-code"></i>
+            <span>Skills</span>
+          </a>
+
+          <a href="#projects">
+            <i class="fa-solid fa-pen"></i>
+            <span>Projects</span>
+          </a>
+
+          <a href="#contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- SECTION 1: Hero -->
+      <section id="home" class="hero-section">
+        <div class="text">
+          <span class="hero-badge">Full Stack Developer</span>
+          <h2>Hi, I'm Selvam <span>👋</span></h2>
+          <p class="hero-description">
+            Motivated Full Stack Developer building polished web applications
+            using HTML, CSS, JavaScript, Python, Flask, and MySQL. I enjoy
+            creating user-friendly interfaces backed by clean, maintainable code.
+          </p>
+
+          <div class="hero-actions">
+            <a class="hero-button primary" href="#projects">View Projects</a>
+            <a class="hero-button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Skills -->
+      <section id="skills" class="skills-section">
+        <div class="skills-header">
+          <span class="section-label">Skills</span>
+          <h2>Tools and technologies I work with</h2>
+          <p>
+            I build responsive interfaces and back-end systems using the modern
+            web stack. These are the core skills I rely on to deliver polished
+            projects.
+          </p>
+        </div>
+
+        <div class="cells">
+          <div class="cell">
+            <div class="skill-icon">
+              <img src="images/html-logo.webp" alt="html logo" />
+            </div>
+            <span>HTML</span>
+          </div>
+
+          <div class="cell">
+            <div class="skill-icon">
+              <img src="images/css-logo.webp" alt="css logo" />
+            </div>
+            <span>CSS</span>
+          </div>
+
+          <div class="cell">
+            <div class="skill-icon">
+              <img src="images/javascript-logo.webp" alt="javascript logo" />
+            </div>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="cell">
+            <div class="skill-icon">
+              <img src="images/python-logo.webp" alt="python logo" />
+            </div>
+            <span>Python</span>
+          </div>
+
+          <div class="cell">
+            <div class="skill-icon">
+              <img src="images/flask-logo.png" alt="flask logo" />
+            </div>
+            <span>Flask</span>
+          </div>
+
+          <div class="cell">
+            <div class="skill-icon">
+              <img src="images/mysql-logo.png" alt="mysql logo" />
+            </div>
+            <span>MySQL</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Projects -->
+      <section id="projects" class="projects-section">
+        <div class="section-intro">
+          <span class="section-label">Projects</span>
+          <h2>Recent work built with focus and polish</h2>
+          <p>
+            These projects highlight responsive UI, clean back-end logic, and
+            thoughtful design for web applications, landing pages, and tools.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-media">
+              <span>
+                Food Ordering App Dashboard
+              </span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-badge">Web App</div>
+              <h3>Online Food Ordering App</h3>
+              <p>
+                Responsive Web App built with HTML, CSS, JavaScript, Flask and MySQL for Ordering Food through Online without much Hassle.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>Flask</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Contact -->
+      <section id="contact" class="contact-section">
+        <h2>Contact</h2>
+        <p class="contact-intro">
+          Ready to collaborate on a project or need a reliable developer for your next website? Get in touch via email or connect on GitHub and LinkedIn.
+        </p>
+
+        <div class="group contact-group">
+          <a class="contact-card contact-email" href="mailto:rselvam.dev@gmail.com">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span>rselvam.dev@gmail.com</span>
+            </div>
+          </a>
+
+          <a class="contact-card contact-github" href="https://github.com/rselvamdev" target="_blank" rel="noopener noreferrer">
+            <div class="icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <strong>GitHub</strong>
+              <span>github.com/rselvamdev</span>
+            </div>
+          </a>
+
+          <a class="contact-card contact-linkedin" href="https://linkedin.com/in/r-selvam" target="_blank" rel="noopener noreferrer">
+            <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>linkedin.com/in/r-selvam</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
